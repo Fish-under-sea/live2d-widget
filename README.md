@@ -1,8 +1,24 @@
 > **⏸️ 暂停维护** · 最近提交：2026-04-13（约 5 个月前）
 >
 > 本仓库为上游 [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget) 的**副本**，仅作留档；请以上游仓库为准。
+
 # Live2D Widget
 
+
+> ## ⚠️ 关于本仓库：这是上游的副本
+>
+> 本仓库是 [**stevenjoezhang/live2d-widget**](https://github.com/stevenjoezhang/live2d-widget)（上游 **10,968 star**）的一份**副本，代码未做修改**，仅作留档与学习参考。
+>
+> | 项 | 说明 |
+> |---|---|
+> | **代码来源** | 与上游一致，未做功能改动（`package.json` 的 `repository` / `author` / `homepage` 仍指向上游与其作者 stevenjoezhang） |
+> | **请以上游为准** | 遇到问题、提 Issue、获取最新版本请前往**上游仓库** —— 本副本**不主动跟进**上游更新 |
+> | **许可** | 沿用上游 **GPL-3.0-or-later**，见 [`LICENSE`](LICENSE)。据此，任何衍生分发也须保持 GPL-3.0 |
+> | **作者与版权** | 归原作者 **stevenjoezhang** 及贡献者所有，详见文末「鸣谢」 |
+>
+> **以下文档内容来自上游项目，原样保留以维持其完整性。**
+
+---
 ![](https://forthebadge.com/images/badges/built-with-love.svg)
 ![](https://forthebadge.com/images/badges/made-with-typescript.svg)
 ![](https://forthebadge.com/images/badges/uses-css.svg)
