@@ -1,3 +1,6 @@
+> **⏸️ 暂停维护** · 最近提交：2026-04-13（约 5 个月前）
+>
+> 本仓库为上游 [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget) 的**副本**，仅作留档；请以上游仓库为准。
 # Live2D Widget
 
 ![](https://forthebadge.com/images/badges/built-with-love.svg)
