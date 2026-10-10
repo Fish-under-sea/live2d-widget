@@ -1,5 +1,24 @@
+> **⏸️ Paused** · Last commit: 2026-04-13 (about 5 months ago)
+>
+> This repository is a **copy** of upstream [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget), kept for the record only; please refer to the upstream repository.
+
 # Live2D Widget
 
+
+> ## ⚠️ About this repository: it is a copy of upstream
+>
+> This repository is a **copy** of [**stevenjoezhang/live2d-widget**](https://github.com/stevenjoezhang/live2d-widget) (upstream **10,968 stars**). **The code is unmodified**; it is kept only for the record and for study.
+>
+> | Item | Notes |
+> |---|---|
+> | **Code origin** | Identical to upstream, with no functional changes (`repository` / `author` / `homepage` in `package.json` still point to upstream and its author stevenjoezhang) |
+> | **Refer to upstream** | For questions, issues, or the latest version, go to the **upstream repository** — this copy does **not actively track** upstream updates |
+> | **License** | Inherits upstream **GPL-3.0-or-later**, see [`LICENSE`](LICENSE). Any derivative distribution must therefore also remain GPL-3.0 |
+> | **Authorship and copyright** | Belong to the original author **stevenjoezhang** and contributors; see "Thanks" at the end |
+>
+> **The documentation below comes from the upstream project and is reproduced verbatim to keep it intact.**
+
+---
 ![](https://forthebadge.com/images/badges/built-with-love.svg)
 ![](https://forthebadge.com/images/badges/made-with-typescript.svg)
 ![](https://forthebadge.com/images/badges/uses-css.svg)
@@ -7,7 +26,7 @@
 ![](https://forthebadge.com/images/badges/powered-by-electricity.svg)
 ![](https://forthebadge.com/images/badges/makes-people-smile.svg)
 
-[中文](README.md)
+[简体中文](README.md) · **English**
 
 ## Features
 
