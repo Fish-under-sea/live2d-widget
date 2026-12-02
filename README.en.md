@@ -1,32 +1,37 @@
-> **⏸️ Paused** · Last commit: 2026-04-13 (about 5 months ago)
->
-> This repository is a **copy** of upstream [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget), kept for the record only; please refer to the upstream repository.
+<div align="center">
 
 # Live2D Widget
 
+[简体中文](README.md) · **English**
 
-> ## ⚠️ About this repository: it is a copy of upstream
->
-> This repository is a **copy** of [**stevenjoezhang/live2d-widget**](https://github.com/stevenjoezhang/live2d-widget) (upstream **10,968 stars**). **The code is unmodified**; it is kept only for the record and for study.
->
-> | Item | Notes |
-> |---|---|
-> | **Code origin** | Identical to upstream, with no functional changes (`repository` / `author` / `homepage` in `package.json` still point to upstream and its author stevenjoezhang) |
-> | **Refer to upstream** | For questions, issues, or the latest version, go to the **upstream repository** — this copy does **not actively track** upstream updates |
-> | **License** | Inherits upstream **GPL-3.0-or-later**, see [`LICENSE`](LICENSE). Any derivative distribution must therefore also remain GPL-3.0 |
-> | **Authorship and copyright** | Belong to the original author **stevenjoezhang** and contributors; see "Thanks" at the end |
->
-> **The documentation below comes from the upstream project and is reproduced verbatim to keep it intact.**
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3-6e7681?style=flat-square)
+[![Upstream](https://img.shields.io/badge/Upstream-stevenjoezhang%2Flive2d--widget-6b4b9e?style=flat-square)](https://github.com/stevenjoezhang/live2d-widget)
+![TypeScript](https://img.shields.io/badge/TypeScript-Web%20Component-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)
+
+**Embeddable Live2D web widget (archival copy of upstream stevenjoezhang/live2d-widget)**
+
+</div>
+
+> [!WARNING]
+> **Maintenance Status: Archived** — This repository is archived and read-only for historical reference. For flagship projects, visit [Fish-under-sea](https://github.com/Fish-under-sea).
 
 ---
-![](https://forthebadge.com/images/badges/built-with-love.svg)
-![](https://forthebadge.com/images/badges/made-with-typescript.svg)
-![](https://forthebadge.com/images/badges/uses-css.svg)
-![](https://forthebadge.com/images/badges/contains-cat-gifs.svg)
-![](https://forthebadge.com/images/badges/powered-by-electricity.svg)
-![](https://forthebadge.com/images/badges/makes-people-smile.svg)
 
-[简体中文](README.md) · **English**
+## ⚠️ About this repository: it is a copy of upstream
+
+This repository is a **copy** of [**stevenjoezhang/live2d-widget**](https://github.com/stevenjoezhang/live2d-widget) (upstream **10,968 stars**). **The code is unmodified**; it is kept only for the record and for study.
+
+| Item | Notes |
+|---|---|
+| **Code origin** | Identical to upstream, with no functional changes (`repository` / `author` / `homepage` in `package.json` still point to upstream and its author stevenjoezhang) |
+| **Refer to upstream** | For questions, issues, or the latest version, go to the **upstream repository** — this copy does **not actively track** upstream updates |
+| **License** | Inherits upstream **GPL-3.0-or-later**, see [`LICENSE`](LICENSE). Any derivative distribution must therefore also remain GPL-3.0 |
+| **Authorship and copyright** | Belong to the original author **stevenjoezhang** and contributors; see "Thanks" at the end |
+
+> The documentation below comes from the upstream project and is reproduced verbatim to keep it intact.
+
+---
 
 ## Features
 

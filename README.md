@@ -1,32 +1,37 @@
-> **⏸️ 暂停维护** · 最近提交：2026-04-13（约 5 个月前）
->
-> 本仓库为上游 [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget) 的**副本**，仅作留档；请以上游仓库为准。
+<div align="center">
 
 # Live2D Widget
 
+**简体中文** · [English](README.en.md)
 
-> ## ⚠️ 关于本仓库：这是上游的副本
->
-> 本仓库是 [**stevenjoezhang/live2d-widget**](https://github.com/stevenjoezhang/live2d-widget)（上游 **10,968 star**）的一份**副本，代码未做修改**，仅作留档与学习参考。
->
-> | 项 | 说明 |
-> |---|---|
-> | **代码来源** | 与上游一致，未做功能改动（`package.json` 的 `repository` / `author` / `homepage` 仍指向上游与其作者 stevenjoezhang） |
-> | **请以上游为准** | 遇到问题、提 Issue、获取最新版本请前往**上游仓库** —— 本副本**不主动跟进**上游更新 |
-> | **许可** | 沿用上游 **GPL-3.0-or-later**，见 [`LICENSE`](LICENSE)。据此，任何衍生分发也须保持 GPL-3.0 |
-> | **作者与版权** | 归原作者 **stevenjoezhang** 及贡献者所有，详见文末「鸣谢」 |
->
-> **以下文档内容来自上游项目，原样保留以维持其完整性。**
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3-6e7681?style=flat-square)
+[![Upstream](https://img.shields.io/badge/Upstream-stevenjoezhang%2Flive2d--widget-6b4b9e?style=flat-square)](https://github.com/stevenjoezhang/live2d-widget)
+![TypeScript](https://img.shields.io/badge/TypeScript-Web%20Component-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)
+
+**可嵌入网页的 Live2D 看板娘组件（上游 stevenjoezhang/live2d-widget 副本，仅作留档）**
+
+</div>
+
+> [!WARNING]
+> **维护状态：已归档（Archived）** — 本项目已停止维护并设为只读归档，代码与文档仅作历史参考。核心主力项目请见 [Fish-under-sea 主页](https://github.com/Fish-under-sea)。
 
 ---
-![](https://forthebadge.com/images/badges/built-with-love.svg)
-![](https://forthebadge.com/images/badges/made-with-typescript.svg)
-![](https://forthebadge.com/images/badges/uses-css.svg)
-![](https://forthebadge.com/images/badges/contains-cat-gifs.svg)
-![](https://forthebadge.com/images/badges/powered-by-electricity.svg)
-![](https://forthebadge.com/images/badges/makes-people-smile.svg)
 
-[English](README.en.md)
+## ⚠️ 关于本仓库：这是上游的副本
+
+本仓库是 [**stevenjoezhang/live2d-widget**](https://github.com/stevenjoezhang/live2d-widget)（上游 **10,968 star**）的一份**副本，代码未做修改**，仅作留档与学习参考。
+
+| 项 | 说明 |
+|---|---|
+| **代码来源** | 与上游一致，未做功能改动（`package.json` 的 `repository` / `author` / `homepage` 仍指向上游与其作者 stevenjoezhang） |
+| **请以上游为准** | 遇到问题、提 Issue、获取最新版本请前往**上游仓库** —— 本副本**不主动跟进**上游更新 |
+| **许可** | 沿用上游 **GPL-3.0-or-later**，见 [`LICENSE`](LICENSE)。据此，任何衍生分发也须保持 GPL-3.0 |
+| **作者与版权** | 归原作者 **stevenjoezhang** 及贡献者所有，详见文末「鸣谢」 |
+
+> 以下文档内容来自上游项目，原样保留以维持其完整性。
+
+---
 
 ## 特性
 
